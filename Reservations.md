@@ -40,4 +40,7 @@ This WTA article has a great overview: [Backcountry and Wilderness Permits Info
 
 [Reservations on State Lands and State Parks (parks.wa.gov)](https://www.parks.wa.gov/223/Reservations)
 
+# Planning a Trip
+
+As always WTA is the best way to find a trip! I like to filter for places requiring the US Forest pass + have established campsites. Then I know I can go with the America the Beautiful Pass and pick up a permit at the trailhead. Another great tip shared with me was to [search for recent overnight trip reports on WTA.](https://www.wta.org/go-outside/trip-reports/tripreport_search?title=&region=all&subregion=all&searchabletext=&author=&startdate=&_submit=&enddate=&_submit=&month=all&hiketypes%3Alist=overnight&format=list&filter=Search)
 
