@@ -23,10 +23,12 @@ Online map is available [here](https://wadnr.maps.arcgis.com/apps/Shortlist/inde
 
 >Do note that dispersed camping is not allowed in developed recreation areas, like trailheads or picnic areas. Use an existing camping site in places like this; don't clear any vegetation to make a new site.
 
-## 2. Permits for Backcountry (*ALL* National Parks, *SOME* US Forest Service, *SOME* State Lands)
+## 2. Permits for Backcountry
 
 This WTA article has a great overview: [Backcountry and Wilderness Permits Info
 ](https://www.wta.org/go-outside/passes/backcountry-wilderness-permit-info)
+
+When do I need permits? TL;DR: *ALL* National Parks, *SOME* US Forest Service, *SOME* State Lands. Many US Forest permits at self serve at the trailheads. Attach to your pack and make sure you have the correct parking pass.
 
 
 1. Reservation on US National Forests Service Land [(recreation.gov)](recreation.gov)
