@@ -29,7 +29,7 @@ This WTA article has a great overview: [Backcountry and Wilderness Permits Info
 ](https://www.wta.org/go-outside/passes/backcountry-wilderness-permit-info)
 
 
-1. [Reservation on US National Forests Service Land (recreation.gov)](recreation.gov)
+1. Reservation on US National Forests Service Land [(recreation.gov)](recreation.gov)
     - Example: [Enchantments Permit page](http://www.recreation.gov/permits/Enchantment_Permit_Area_Wa/r/wildernessAreaDetails.do?page=detail&contractCode=NRSO&parkId=72280&topTabIndex=Permits), [Mount Margaret backcountry](http://www.recreation.gov/wildernessAreaDetails.do?page=detail&contractCode=NRSO&parkId=111240) for St. Helens
 2. National Parks (nps.gov)
    1. [Northern Cascades](https://www.nps.gov/noca/planyourvisit/backcountry-reservations.htm)
